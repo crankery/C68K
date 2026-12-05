@@ -1,0 +1,5 @@
+# C68K GAL equations
+
+Put GALasm source files (`*.gal`) in this directory. `make pld` from the project root builds the local GALasm executable and assembles every source into `build/pld/`, producing JEDEC (`.jed`), fuse (`.fus`) and pin (`.pin`) reports. GALasm also writes a `.chp` report beside them. The input is copied before assembly because GALasm writes output beside the input file.
+
+No CPU GAL image is defined yet. U2's signal pins are still unconnected in the KiCad draft, so a guessed pin assignment would not match hardware. The first image should be written alongside a reviewed U2 pin map, ROM/RAM select equations, BOOT state and DTACK timing plan. See the [rosco_m68k r2 decoder](https://github.com/rosco-m68k/rosco_m68k/blob/develop/code/pld/r2/address_decoder/ic2_address_decoder.pld) and [glue equations](https://github.com/rosco-m68k/rosco_m68k/blob/develop/code/pld/r2/glue/ic5_glue_logic.pld) for architectural reference.
