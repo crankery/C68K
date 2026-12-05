@@ -1,0 +1,40 @@
+GAL22V10
+C68KDECODE
+
+; Draft U2: active-low physical bus signals use unsuffixed GALasm names.
+; Pins 1-12. Pin 1 is combinational input; this GAL has no registered outputs.
+AS RW UDS LDS A20 A21 A22 A23 BOOT CYCLEOK NC GND
+; Pins 13-24 in ascending order. ROMACK is three-state /DTACK for ROM.
+NC NC NC ROMACK ROMCS RAMCS ROMOEU ROMOEL IOSEL MEMWE MEMOE VCC
+
+; Common memory strobes. The RAM card gates these with /LDS and /UDS.
+MEMOE = AS + /RW
+MEMWE = AS + RW
+
+; I/O is reserved at $F00000-$FFFFFF. The I/O board must finish /DTACK.
+/IOSEL = CYCLEOK * /AS * A23 * A22 * A21 * A20
+
+; Permanent ROM at $E00000-$EFFFFF; during BOOT=0, read-only low alias
+; at $000000-$0FFFFF. Both flash /CE pins use ROMCS. Each /OE is lane gated.
+/ROMCS = CYCLEOK * /AS * RW * A23 * A22 * A21 * /A20
+       + CYCLEOK * /AS * RW * /BOOT * /A23 * /A22 * /A21 * /A20
+ROMOEL = ROMCS + LDS
+ROMOEU = ROMCS + UDS
+
+; RAM occupies $000000-$DFFFFF, except low ROM reads while BOOT=0.
+; Writes at zero still reach RAM beneath the ROM view.
+/RAMCS = CYCLEOK * /AS * /A23 * A22
+       + CYCLEOK * /AS * /A23 * A21
+       + CYCLEOK * /AS * /A23 * A20
+       + CYCLEOK * /AS * /A23 * BOOT
+       + CYCLEOK * /AS * /A23 * /RW
+       + CYCLEOK * /AS * A23 * /A22
+       + CYCLEOK * /AS * A23 * A22 * /A21
+
+; Drive /DTACK low only for ROM. A pull-up and other responders handle RAM/IO.
+ROMACK.T = GND
+ROMACK.E = /ROMCS
+
+DESCRIPTION
+Draft combinational C68K decoder. Do not program until schematic pin map,
+RAM acknowledge return, timing and power-on reset are reviewed.
