@@ -610,6 +610,12 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -660,7 +666,7 @@
         "uuid": "66b4dcae-6909-4680-a846-c6d534a8c498"
       }
     ],
-    "used_designators": "H1-4,#PWR35",
+    "used_designators": "#PWR32,#PWR44,J5",
     "variants": []
   },
   "sheets": [
