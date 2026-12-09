@@ -1,0 +1,23 @@
+GAL22V10
+C68KBOOT
+
+; Draft second GAL. Pin 1 clocks BOOT on the rising edge of /AS (cycle end).
+AS RESET FC2 FC1 FC0 RW A18 A19 A20 A21 A22 GND
+; A23 on pin 13; CYCLEOK pin 22; BOOT register pin 23.
+A23 NC NC NC NC NC NC NC NC CYCLEOK BOOT VCC
+
+; RESET is active low from an external power-on reset circuit.
+AR = /RESET
+
+; BOOT=0 after reset. The first supervisor-data write to $040000-$0BFFFF
+; sets BOOT=1, then feedback holds it until the next hardware reset.
+BOOT.R = BOOT
+       + RESET * FC2 * /FC1 * FC0 * /RW * /A23 * /A22 * /A21 * /A20 * A18 * /A19
+       + RESET * FC2 * /FC1 * FC0 * /RW * /A23 * /A22 * /A21 * /A20 * /A18 * A19
+
+; High on ordinary bus cycles, low on CPU-space interrupt acknowledge.
+CYCLEOK = /FC2 + /FC1 + /FC0
+
+DESCRIPTION
+Draft BOOT latch for C68K. Requires a defined RESET pulse and /AS timing.
+Second GAL is not yet present in the CPU schematic.

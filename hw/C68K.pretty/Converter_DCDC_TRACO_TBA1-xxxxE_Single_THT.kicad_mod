@@ -1,0 +1,248 @@
+(footprint "Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, TRACO, TBA1-xxxxE, Single, 1W, Rev. October 31. 2023, https://www.tracopower.com/products/tba1e.pdf")
+	(tags "DCDC-Converter TRACO TBA1E THT SIP-7 1W")
+	(property "Reference" "REF**"
+		(at -3.597833 8.753 90)
+		(layer "F.SilkS")
+		(uuid "5c6ef77c-1eb3-40c1-944d-09e410d6aed7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bcad05a-676a-4dcd-831e-e7a9edc1edd5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c832dac-482c-4a1b-8b09-2cb04fe71652")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "converter_ACDC_DCDC"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "97e11bef-2474-4105-82c8-c11968208b3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT"
+		(at -1.852167 8.753001 90)
+		(layer "F.SilkS")
+		(uuid "03d98bb0-b00f-46d9-8179-13c4c881cbcf")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.76 -2.51)
+		(end 1.46 -2.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cfa5a007-fd51-4057-8e56-4186c08126dd")
+	)
+	(fp_line
+		(start -4.76 -0.296)
+		(end -4.76 -2.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c5012ba-2e91-42ed-aa48-62d8c314b022")
+	)
+	(fp_line
+		(start -4.76 17.21)
+		(end -4.76 0.296)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4fb3e5fc-5cad-46e3-a6d4-f4c48a40a5a0")
+	)
+	(fp_line
+		(start 1.46 -2.51)
+		(end 1.46 -1.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c63a093a-4dc5-46c7-9732-fcee283e498a")
+	)
+	(fp_line
+		(start 1.46 1.12)
+		(end 1.46 1.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5fa8753e-c617-437f-92e5-a018d5e96d18")
+	)
+	(fp_line
+		(start 1.46 3.475)
+		(end 1.46 6.725)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc2e1fec-1a7a-4a20-8f7a-e48aed474c77")
+	)
+	(fp_line
+		(start 1.46 8.525)
+		(end 1.46 11.775)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16a2d852-628e-4ba3-bc32-ba42ee88cd93")
+	)
+	(fp_line
+		(start 1.46 13.71)
+		(end 1.46 17.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43f52bec-d8c2-4e4d-8c72-441d004a83b3")
+	)
+	(fp_line
+		(start 1.46 17.21)
+		(end -4.76 17.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a7236e8-6cd6-40e7-9df9-4d8f45422c16")
+	)
+	(fp_poly
+		(pts
+			(xy -4.76 0) (xy -5.23 0.34) (xy -5.23 -0.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "cada51c6-a144-4304-a0d9-303250220193")
+	)
+	(fp_rect
+		(start -4.9 -2.65)
+		(end 1.6 17.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3accbc8f-ed36-4608-8398-2bd8da7ac440")
+	)
+	(fp_poly
+		(pts
+			(xy -3.65 -2.4) (xy 1.35 -2.4) (xy 1.35 17.1) (xy -4.65 17.1) (xy -4.65 -1.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c3ffe95b-a791-4d9f-a926-c8bb0bc95c70")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.5 0)
+		(size 2.5 2)
+		(drill oval 2 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.166667)
+		(uuid "b7697777-a0de-4cb9-ace6-c25eedcf5323")
+	)
+	(pad "2" thru_hole oval
+		(at 0.5 2.54)
+		(size 2.5 2)
+		(drill oval 2 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c6ac0f24-69ad-4e1d-8c5c-adbbc7092d03")
+	)
+	(pad "4" thru_hole oval
+		(at 0.5 7.62)
+		(size 2.5 2)
+		(drill oval 2 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "383c2ed5-d438-4533-bb76-926bdc1dc52e")
+	)
+	(pad "6" thru_hole oval
+		(at 0.5 12.7)
+		(size 2.5 2)
+		(drill oval 2 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f951c72d-d2af-4640-9842-e72553c02ef1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TBA1-xxxxE_Single_THT.step"
+		(hide yes)
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "/Users/dave/Source/crankery/C68K/hw/3D/B0515S-2W.stp"
+		(offset
+			(xyz 1 -7.4 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

@@ -1,21 +1,23 @@
 PYTHON ?= python3
-GALASM := tools/GALasm/src/galasm
-GALASM_SOURCES := $(wildcard tools/GALasm/src/*.c tools/GALasm/src/*.h tools/GALasm/src/Makefile)
+KICAD_CLI ?= $(or $(shell command -v kicad-cli 2>/dev/null),/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli)
+PCB_ZIPS := build/pcb/C68K.zip build/pcb/io.zip build/pcb/mem.zip
+GALASM := sw/tools/GALasm/src/galasm
+GALASM_SOURCES := $(wildcard sw/tools/GALasm/src/*.c sw/tools/GALasm/src/*.h sw/tools/GALasm/src/Makefile)
 GAL_SOURCES := $(wildcard hw/pld/*.gal)
 GAL_JEDECS := $(patsubst hw/pld/%.gal,build/pld/%.jed,$(GAL_SOURCES))
 GAL_FUSE_MAPS := $(patsubst hw/pld/%.gal,build/pld/%.fus,$(GAL_SOURCES))
 GAL_PIN_REPORTS := $(patsubst hw/pld/%.gal,build/pld/%.pin,$(GAL_SOURCES))
 
-.PHONY: all rom tools pld test clean
+.PHONY: all rom tools pld pld-drafts pcb test clean
 
 all: rom pld
 
 tools:
-	$(MAKE) -C tools setup
-	$(MAKE) -C tools/GALasm/src galasm
+	$(MAKE) -C sw/tools setup
+	$(MAKE) -C sw/tools/GALasm/src galasm
 
 $(GALASM): $(GALASM_SOURCES)
-	$(MAKE) -C tools/GALasm/src galasm
+	$(MAKE) -C sw/tools/GALasm/src galasm
 
 # GALasm writes outputs beside the input, so assemble a copy under build/.
 build/pld/%.jed build/pld/%.fus build/pld/%.pin: hw/pld/%.gal $(GALASM)
@@ -25,14 +27,31 @@ build/pld/%.jed build/pld/%.fus build/pld/%.pin: hw/pld/%.gal $(GALASM)
 
 pld: $(GALASM) $(GAL_JEDECS) $(GAL_FUSE_MAPS) $(GAL_PIN_REPORTS)
 
+# Provisional CPU equations are assembled separately until the schematic agrees.
+pld-drafts: $(GALASM)
+	@mkdir -p build/pld/drafts
+	@cp hw/pld/drafts/*.gal build/pld/drafts/
+	@for source in build/pld/drafts/*.gal; do $(GALASM) "$$source" || exit 1; done
+
+pcb: $(PCB_ZIPS)
+
+build/pcb/C68K.zip: hw/C68K.kicad_pcb hw/C68K.kicad_pro sw/tools/package_pcb.py
+	$(PYTHON) sw/tools/package_pcb.py --kicad-cli "$(KICAD_CLI)" $< $@
+
+build/pcb/io.zip: hw/io/io.kicad_pcb hw/io/io.kicad_pro sw/tools/package_pcb.py
+	$(PYTHON) sw/tools/package_pcb.py --kicad-cli "$(KICAD_CLI)" $< $@
+
+build/pcb/mem.zip: hw/mem/mem.kicad_pcb hw/mem/mem.kicad_pro sw/tools/package_pcb.py
+	$(PYTHON) sw/tools/package_pcb.py --kicad-cli "$(KICAD_CLI)" $< $@
+
 rom:
-	$(MAKE) -C tools all
+	$(MAKE) -C sw/tools all
 
 test:
-	$(MAKE) -C tests test
+	$(MAKE) -C sw/tests test
 
 clean:
-	$(MAKE) -C tools clean
-	$(MAKE) -C tests clean
-	$(MAKE) -C tools/GALasm/src clean
-	rm -rf build/pld
+	$(MAKE) -C sw/tools clean
+	$(MAKE) -C sw/tests clean
+	$(MAKE) -C sw/tools/GALasm/src clean
+	rm -rf build/pld build/pcb
