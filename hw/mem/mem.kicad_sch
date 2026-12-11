@@ -8079,7 +8079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "C68K:DIP-16_W7.62mm"
 			(at 87.63 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8201,7 +8201,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 129.54 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -8439,7 +8439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -8689,7 +8689,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 264.16 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8859,7 +8859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 172.72 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9095,7 +9095,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 45.72 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -9253,7 +9253,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 259.08 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -9491,7 +9491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -9739,7 +9739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 24.13 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -9917,7 +9917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 215.9 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -9997,7 +9997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 259.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10079,7 +10079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "C68K:DIP-16_W7.62mm"
 			(at 29.21 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -10203,7 +10203,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "C68K:DIP-14_W7.62mm"
 			(at 50.8 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +10397,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "C68K:DIP-14_W7.62mm"
 			(at 44.45 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -10749,7 +10749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 220.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10999,7 +10999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 134.62 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11169,7 +11169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "C68K:DIP-16_W7.62mm"
 			(at 43.18 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -11293,7 +11293,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 177.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11619,7 +11619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "C68K:DIP-14_W7.62mm"
 			(at 88.9 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -11814,7 +11814,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "C68K:DIP-14_W7.62mm"
 			(at 44.45 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -12086,7 +12086,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "C68K:DIP-14_W7.62mm"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -12358,7 +12358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 129.54 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -12672,7 +12672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 215.9 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -12832,7 +12832,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 264.16 127 0)
 			(hide yes)
 			(show_name no)
@@ -13401,7 +13401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+		(property "Footprint" "C68K:DIP-32_W15.24mm_Socket"
 			(at 134.62 127 0)
 			(hide yes)
 			(show_name no)
@@ -13961,7 +13961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
+		(property "Footprint" "C68K:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 172.72 21.59 0)
 			(hide yes)
 			(show_name no)
