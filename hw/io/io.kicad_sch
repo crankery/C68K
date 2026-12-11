@@ -10359,7 +10359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "C68K:PCB"
 			(at 38.1 21.59 0)
 			(hide yes)
 			(show_name no)
