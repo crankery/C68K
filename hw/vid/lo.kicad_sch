@@ -11705,7 +11705,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "C68K:PCB"
+		(property "Footprint" "C68K:PCB-OpenTop"
 			(at 54.61 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13176,7 +13176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
 			(at 55.88 182.88 0)
 			(hide yes)
 			(show_name no)
