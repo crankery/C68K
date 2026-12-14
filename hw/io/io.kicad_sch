@@ -9518,7 +9518,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "C68K:BatteryHolder_Keystone_1060_1x2032"
 			(at 185.166 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -10992,7 +10992,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 191.77 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12958,7 +12958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Oscillator:Oscillator_DIP-14"
+		(property "Footprint" "C68K:Oscillator_DIP-14"
 			(at 228.6 43.18 0)
 			(hide yes)
 			(show_name no)
