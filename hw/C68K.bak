@@ -42,7 +42,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/cd4052b.pdf"
+		(property "Datasheet" ""
 			(at -0.508 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53,7 +53,7 @@
 				)
 			)
 		)
-		(property "Description" "CMOS double 4-channel analog multiplexer/demultiplexer, TSSOP-16/DIP-16/SOIC-16"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64,7 +64,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "analog switch selector multiplexer"
+		(property "ki_keywords" "switch selector multiplexer"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -181,7 +181,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.572 11.43) (xy -5.08 11.43)
+					(xy -4.572 10.16) (xy -5.08 10.16)
 				)
 				(stroke
 					(width 0.254)
@@ -337,7 +337,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 11.43) (xy -3.175 11.43)
+					(xy -3.81 10.16) (xy -3.175 10.16)
 				)
 				(stroke
 					(width 0.254)
@@ -371,7 +371,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.778 11.43) (xy -2.286 11.43)
+					(xy -1.778 10.16) (xy -2.286 10.16)
 				)
 				(stroke
 					(width 0.254)
@@ -407,7 +407,7 @@
 			)
 			(polyline
 				(pts
-					(xy -0.508 11.43) (xy -1.016 11.43)
+					(xy -0.508 10.16) (xy -1.016 10.16)
 				)
 				(stroke
 					(width 0.254)
@@ -419,43 +419,7 @@
 			)
 			(polyline
 				(pts
-					(xy -0.508 10.922) (xy -0.508 11.43)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.508 9.906) (xy -0.508 10.414)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.508 8.89) (xy -0.508 9.525)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.508 8.89) (xy -0.508 9.398)
+					(xy -0.508 9.525) (xy -0.508 8.89)
 				)
 				(stroke
 					(width 0.254)
@@ -876,7 +840,7 @@
 			(pin input line
 				(at -12.7 -10.16 0)
 				(length 2.54)
-				(name "INH"
+				(name "~{E}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1054,9 +1018,9 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 17.78 270)
+				(at 0 17.78 270)
 				(length 2.54)
-				(name "VDD"
+				(name "VCC"
 					(effects
 						(font
 							(size 1.27 1.27)
